@@ -1,0 +1,136 @@
+{
+  "employees": [
+    {
+      "name": "Ramesh Patel",
+      "email": "ramesh.patel@lic.in",
+      "phone": "9876543211",
+      "department": "Finance",
+      "position": "Accountant",
+      "salary": 65000,
+      "dateOfJoining": "2021-06-20",
+      "location": "Chennai",
+      "isActive": true,
+      "id": "2"
+    },
+    {
+      "name": "Mahesh Sharma",
+      "email": "mahesh.sharma@flipkart.com",
+      "phone": "9876543212",
+      "department": "IT",
+      "position": "Software Developer",
+      "salary": 95000,
+      "dateOfJoining": "2019-08-10",
+      "location": "Bangalore",
+      "isActive": false,
+      "id": "3"
+    },
+    {
+      "id": "1c02",
+      "name": "Dinesh Kumar",
+      "email": "dinesh_k22@gmail.com",
+      "phone": "9879878877",
+      "department": "HR",
+      "position": "Senior",
+      "salary": 65000,
+      "dateOfJoining": "2025-09-02",
+      "location": "Delhi",
+      "isActive": true
+    },
+    {
+      "id": "72bb",
+      "name": "Dinesh Kumar",
+      "email": "dinesh_k22@gmail.com",
+      "phone": "9879878877",
+      "department": "Finance",
+      "position": "Senior",
+      "salary": 88000,
+      "dateOfJoining": "2025-11-05",
+      "location": "Bangalore",
+      "isActive": true
+    },
+    {
+      "id": "fcc5",
+      "name": "Dinesh Kumar",
+      "email": "dinesh_k22@gmail.com",
+      "phone": "9879878877",
+      "department": "IT",
+      "position": "Senior",
+      "salary": 33000,
+      "dateOfJoining": "2025-11-08",
+      "location": "Hyderabad",
+      "isActive": true
+    },
+    {
+      "id": "c7ac",
+      "name": "Dinesh Kumar",
+      "email": "dinesh_k22@gmail.com",
+      "phone": "9879878877",
+      "department": "IT",
+      "position": "Senior",
+      "salary": 33000,
+      "dateOfJoining": "2025-11-08",
+      "location": "Hyderabad",
+      "isActive": true
+    },
+    {
+      "id": "442a",
+      "name": "Nakul Tanwar",
+      "email": "nakul@gmail.com",
+      "phone": "1234567890",
+      "department": "Sales",
+      "position": "Senior Software Engineer",
+      "salary": 100000,
+      "dateOfJoining": "2025-01-01",
+      "location": "Delhi",
+      "isActive": true
+    },
+    {
+      "id": "f087",
+      "name": "Pinku",
+      "email": "pinku@yaoo.com",
+      "phone": "1231231234",
+      "department": "Finance",
+      "position": "Accountant",
+      "salary": 50000,
+      "dateOfJoining": "2025-12-04",
+      "location": "Bangalore",
+      "isActive": true
+    }
+  ],
+  "departments": [
+    {
+      "id": "1",
+      "name": "Engineering"
+    },
+    {
+      "id": "2",
+      "name": "Finance"
+    },
+    {
+      "id": "3",
+      "name": "IT"
+    },
+    {
+      "id": "4",
+      "name": "HR"
+    },
+    {
+      "id": "5",
+      "name": "Sales"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "username": "Nakul",
+      "password": "123456",
+      "role": "guest"
+    }
+  ]
+}
